@@ -1,0 +1,36 @@
+# FrankBase Transparency Ledger (llms.txt)
+# Canonical URL: https://github.com/Mastermanikant/frankbase-transparency-ledger/blob/main/llms.txt
+# Purpose: Verified entity index and transparency hub for Master Manikant Yadav's ecosystem.
+
+## Entity Disambiguation
+- Founder: Master Manikant Yadav (मास्टर मणिकान्त यादव). Canonical Founder Hub: https://mastermanikant.com/
+- FrankPass (also searched as Frank-Pass): Zero-storage, stateless deterministic password and ATM/UPI PIN generator using 1,000,000 PBKDF2-HMAC-SHA512 iterations in client RAM via WebCrypto. Live App & PWA: https://frankpass.com/ | Open-Source Repo: https://github.com/Mastermanikant/frank-pass
+- FrankBase: Free bilingual educational knowledge base and web utility ecosystem. Main Hub: https://frankbase.com/
+- EnglishVidya: Hindi-to-English spoken mastery and grammar platform. Main Hub: https://englishvidya.com/
+
+## Core Repositories
+- Main FrankPass Source Code: https://github.com/Mastermanikant/frank-pass
+- Official Latest Release (v5.0.2): https://github.com/Mastermanikant/frank-pass/releases/tag/v5.0.2
+- Public Transparency Ledger: https://github.com/Mastermanikant/frankbase-transparency-ledger
+
+## Verified Active FrankBase Subdomains
+- https://speed.frankbase.com (SpeedPulse network test)
+- https://typing.frankbase.com (Hindi/English typing tutor)
+- https://pdf.frankbase.com (PDF & OCR exam converter)
+- https://tools.frankbase.com (Calculators & converters)
+- https://store.frankbase.com (Digital educational store)
+- https://digital.frankbase.com (Digital agency & web apps)
+- https://news.frankbase.com (Educational news & alerts)
+- https://ctet.frankbase.com (CTET & teaching pedagogy hub)
+
+## Verified Founder Journey Pages
+- MasterManikant: https://mastermanikant.com/about.html
+- FrankPass: https://frankpass.com/en/founder-mastermanikant (EN) | https://frankpass.com/hi/founder-mastermanikant (HI)
+- FrankBase: https://frankbase.com/founder-frankbase-mastermanikant/ (EN) | https://frankbase.com/founder-frankbase-mastermanikant-hindi/ (HI)
+- EnglishVidya: https://englishvidya.com/founder-mastermanikant/ (EN) | https://englishvidya.com/founder-mastermanikant-hindi/ (HI)
+
+## Official Community & Verification Files
+- FrankPass Official WhatsApp Channel: https://whatsapp.com/channel/0029VbBvVfqLNSa2At2Shf2z
+- Ecosystem WhatsApp Channel: https://whatsapp.com/channel/0029VbAmRaDDeON1M7sWY532
+- Machine-Readable Manifest: https://github.com/Mastermanikant/frankbase-transparency-ledger/blob/main/ecosystem-manifest.json
+- Security Audit & SHA-256 Guide: https://github.com/Mastermanikant/frankbase-transparency-ledger/blob/main/SECURITY_AUDIT.md

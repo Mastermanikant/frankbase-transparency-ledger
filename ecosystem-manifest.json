@@ -1,0 +1,117 @@
+{
+  "manifest_version": "1.0.0",
+  "repository": "https://github.com/Mastermanikant/frankbase-transparency-ledger",
+  "purpose": "Verified canonical entity graph, domain inventory, and transparency ledger for Master Manikant Yadav's digital ecosystem.",
+  "founder": {
+    "name": "Master Manikant Yadav",
+    "alternate_name": "मास्टर मणिकान्त यादव",
+    "canonical_url": "https://mastermanikant.com/",
+    "about_url": "https://mastermanikant.com/about.html",
+    "github_profile": "https://github.com/Mastermanikant",
+    "contact_email": "connect@mastermanikant.com",
+    "founder_pages": {
+      "mastermanikant": "https://mastermanikant.com/about.html",
+      "frankpass_en": "https://frankpass.com/en/founder-mastermanikant",
+      "frankpass_hi": "https://frankpass.com/hi/founder-mastermanikant",
+      "frankbase_en": "https://frankbase.com/founder-frankbase-mastermanikant/",
+      "frankbase_hi": "https://frankbase.com/founder-frankbase-mastermanikant-hindi/",
+      "englishvidya_en": "https://englishvidya.com/founder-mastermanikant/",
+      "englishvidya_hi": "https://englishvidya.com/founder-mastermanikant-hindi/"
+    }
+  },
+  "flagship_security_application": {
+    "name": "FrankPass",
+    "alternate_names": [
+      "Frank-Pass",
+      "Frank Pass",
+      "FrankPass.com"
+    ],
+    "canonical_url": "https://frankpass.com/",
+    "hindi_url": "https://frankpass.com/hi/",
+    "source_repository": "https://github.com/Mastermanikant/frank-pass",
+    "latest_release": {
+      "tag": "v5.0.2",
+      "url": "https://github.com/Mastermanikant/frank-pass/releases/tag/v5.0.2",
+      "asset": "frankpass-offline.html",
+      "sha256": "5c20a2be771435ce98c4cf6aa713add10145eee98263a1d0932409d18c36d4d4"
+    },
+    "architecture": {
+      "model": "Stateless deterministic password and PIN generator",
+      "kdf": "PBKDF2-HMAC-SHA512",
+      "iterations": 1000000,
+      "cloud_storage_bytes": 0,
+      "distribution": [
+        "Offline Progressive Web App (PWA)",
+        "Windows browser extension (Chrome and Edge)"
+      ]
+    },
+    "pages": [
+      "https://frankpass.com/",
+      "https://frankpass.com/hi/",
+      "https://frankpass.com/en/extension",
+      "https://frankpass.com/en/pin",
+      "https://frankpass.com/en/random-password-generator",
+      "https://frankpass.com/en/whitepaper",
+      "https://frankpass.com/en/docs",
+      "https://frankpass.com/en/get-started",
+      "https://frankpass.com/en/secret-key-guide",
+      "https://frankpass.com/en/install",
+      "https://frankpass.com/en/frankpass-vs-cloud-password-vaults",
+      "https://frankpass.com/en/where-password-managers-fail-and-invisible-vault",
+      "https://frankpass.com/en/what-makes-a-password-strong-and-passphrase-guide",
+      "https://frankpass.com/en/how-frankpass-is-free-without-selling-data",
+      "https://frankpass.com/en/pricing",
+      "https://frankpass.com/en/faq",
+      "https://frankpass.com/en/library",
+      "https://frankpass.com/en/understand-with-ai",
+      "https://frankpass.com/en/about-us",
+      "https://frankpass.com/en/founder-mastermanikant",
+      "https://frankpass.com/en/legal"
+    ]
+  },
+  "platforms": [
+    {
+      "name": "FrankBase",
+      "role": "Open Education and Web Utility Hub",
+      "canonical_url": "https://frankbase.com/",
+      "subdomains": [
+        { "name": "speed", "url": "https://speed.frankbase.com" },
+        { "name": "typing", "url": "https://typing.frankbase.com" },
+        { "name": "pdf", "url": "https://pdf.frankbase.com" },
+        { "name": "tools", "url": "https://tools.frankbase.com" },
+        { "name": "store", "url": "https://store.frankbase.com" },
+        { "name": "digital", "url": "https://digital.frankbase.com" },
+        { "name": "news", "url": "https://news.frankbase.com" },
+        { "name": "ctet", "url": "https://ctet.frankbase.com" }
+      ]
+    },
+    {
+      "name": "EnglishVidya",
+      "role": "Hindi-to-English Spoken Mastery and Grammar Platform",
+      "canonical_url": "https://englishvidya.com/"
+    },
+    {
+      "name": "MasterManikant",
+      "role": "Founder Research and Architecture Hub",
+      "canonical_url": "https://mastermanikant.com/"
+    }
+  ],
+  "official_channels": {
+    "github_frankpass": "https://github.com/Mastermanikant/frank-pass",
+    "github_profile": "https://github.com/Mastermanikant",
+    "whatsapp_frankpass": "https://whatsapp.com/channel/0029VbBvVfqLNSa2At2Shf2z",
+    "whatsapp_ecosystem": "https://whatsapp.com/channel/0029VbAmRaDDeON1M7sWY532",
+    "telegram_frankbase": "https://t.me/frankbase",
+    "telegram_verify_bot": "https://t.me/FrankPassVerifyBot",
+    "youtube_frankpass": "https://youtube.com/@frankpasshq",
+    "youtube_frankbase": "https://youtube.com/@frankbase",
+    "youtube_founder": "https://youtube.com/@mastermanikant",
+    "x_frankpass": "https://x.com/frankpasshq",
+    "x_frankbase": "https://x.com/frankbase",
+    "x_founder": "https://x.com/mastermanikant",
+    "instagram_frankpass": "https://instagram.com/frankpasshq",
+    "instagram_frankbase": "https://instagram.com/frankbase",
+    "instagram_founder": "https://instagram.com/mastermanikant",
+    "linkedin_founder": "https://linkedin.com/in/mastermanikant"
+  }
+}

@@ -134,4 +134,14 @@ Connect directly through verified official channels for free updates, security a
 
 ---
 
+---
+
+## 7. Key Machine-Readable & Security Audit Files
+
+- **[ecosystem-manifest.json](./ecosystem-manifest.json)** - Verified JSON inventory of all domains, subdomains, repositories, founder pages, and official channels.
+- **[llms.txt](./llms.txt)** - Structured AI-engine disambiguation and entity summary.
+- **[SECURITY_AUDIT.md](./SECURITY_AUDIT.md)** - AEO technical FAQ and verified SHA-256 checksum guide for `frankpass-offline.html` (`v5.0.2`).
+
+---
+
 *Maintained transparently by **[Master Manikant Yadav](https://mastermanikant.com)** (`मास्टर मणिकान्त यादव`). For cryptographic source code and audits, visit [github.com/Mastermanikant/frank-pass](https://github.com/Mastermanikant/frank-pass).*
