@@ -5,7 +5,7 @@
 > **[https://github.com/Mastermanikant/frank-pass](https://github.com/Mastermanikant/frank-pass)**  
 > **Live Production App (Zero Cloud Storage):** [https://frankpass.com](https://frankpass.com)
 
-Welcome to the official public transparency ledger and ecosystem directory of the **FrankBase Digital Ecosystem** and **FrankPass**, architected and governed by **Master Manikant Yadav** (`मास्टर मणिकान्त यादव`).
+Welcome to the official public transparency ledger and ecosystem directory of the **FrankBase Digital Ecosystem** and **FrankPass**, architected and governed by **[Master Manikant Yadav](https://mastermanikant.com)** (`मास्टर मणिकान्त यादव`).
 
 This ledger exists so users, developers, security researchers, and search systems can transparently inspect **every active project, every FrankPass page, browser extension details, all FrankBase subdomains, upcoming roadmap modules, and verified community channels** in one place.
 
@@ -64,7 +64,7 @@ For complete technical specifications, security guides, and tools, explore every
 
 ## 3. FrankBase Ecosystem (`frankbase.com`) & All Subdomains
 
-**FrankBase** ([https://frankbase.com](https://frankbase.com)) is an open educational knowledge base and zero-bloat web utility ecosystem founded by **Master Manikant Yadav**, providing 100% free, unpaywalled study materials (Bihar Board Class 10/12, BPSC TRE, Bihar STET, CTET) alongside fast privacy-first web utilities.
+**FrankBase** ([https://frankbase.com](https://frankbase.com)) is an open educational knowledge base and zero-bloat web utility ecosystem founded by **[Master Manikant Yadav](https://mastermanikant.com)**, providing 100% free, unpaywalled study materials (Bihar Board Class 10/12, BPSC TRE, Bihar STET, CTET) alongside fast privacy-first web utilities.
 
 ### Active FrankBase Subdomains & Sister Platforms
 
@@ -100,7 +100,20 @@ The following modules are currently under active development or architectural st
 
 ---
 
-## 5. Official Social Media & Free WhatsApp Communities
+## 5. Founder's Journey Across Every Ecosystem Website
+
+**[Master Manikant Yadav](https://mastermanikant.com)** (`मास्टर मणिकान्त यादव`) has documented a distinct founder story and architectural journey on each flagship platform. Read each platform's main site and its dedicated founder page below:
+
+| Ecosystem Website | Main Website | Read About Founder's Journey (English) | Read About Founder's Journey (Hindi) |
+| :--- | :--- | :--- | :--- |
+| **MasterManikant (Flagship)** | [mastermanikant.com](https://mastermanikant.com/) | [About Master Manikant](https://mastermanikant.com/about.html) | [Stateless Origin Essay (HI)](https://mastermanikant.com/why-i-built-a-stateless-password-generator-without-cloud-sync-hindi.html) |
+| **FrankPass (Security)** | [frankpass.com](https://frankpass.com/) | [FrankPass Founder Journey](https://frankpass.com/en/founder-mastermanikant) | [FrankPass संस्थापक कहानी](https://frankpass.com/hi/founder-mastermanikant) |
+| **FrankBase (Education)** | [frankbase.com](https://frankbase.com/) | [FrankBase Founder Journey](https://frankbase.com/founder-frankbase-mastermanikant/) | [FrankBase संस्थापक कहानी](https://frankbase.com/founder-frankbase-mastermanikant-hindi/) |
+| **EnglishVidya (Language)** | [englishvidya.com](https://englishvidya.com/) | [EnglishVidya Founder Journey](https://englishvidya.com/founder-mastermanikant/) | [EnglishVidya संस्थापक कहानी](https://englishvidya.com/founder-mastermanikant-hindi/) |
+
+---
+
+## 6. Official Social Media & Free WhatsApp Communities
 
 Connect directly through verified official channels for free updates, security announcements, and educational releases:
 
@@ -121,4 +134,4 @@ Connect directly through verified official channels for free updates, security a
 
 ---
 
-*Maintained transparently by Master Manikant Yadav (`मास्टर मणिकान्त यादव`). For cryptographic source code and audits, visit [github.com/Mastermanikant/frank-pass](https://github.com/Mastermanikant/frank-pass).*
+*Maintained transparently by **[Master Manikant Yadav](https://mastermanikant.com)** (`मास्टर मणिकान्त यादव`). For cryptographic source code and audits, visit [github.com/Mastermanikant/frank-pass](https://github.com/Mastermanikant/frank-pass).*
