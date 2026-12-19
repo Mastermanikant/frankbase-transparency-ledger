@@ -1,0 +1,15 @@
+{
+  "project_id": "39_frankbase-transparency-ledger",
+  "domain": "https://frankbase.com",
+  "stack": [
+    "general"
+  ],
+  "functions": [],
+  "entry_files": [
+    "PROJECT_STATUS.md"
+  ],
+  "wrangler_toml": [],
+  "has_ssot_canonical": false,
+  "docs_dir": null,
+  "github_remote": "https://github.com/Mastermanikant/frankbase-transparency-ledger.git"
+}
