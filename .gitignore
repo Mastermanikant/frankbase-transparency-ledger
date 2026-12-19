@@ -1,0 +1,12 @@
+﻿.DS_Store
+Thumbs.db
+node_modules/
+*.log
+.env
+.env.*
+
+# Auto-added SSOT safety ignores
+_releases/
+*.exe
+*.apk
+*.msi
