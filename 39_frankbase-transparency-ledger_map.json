@@ -1,0 +1,90 @@
+{
+  "schema_version": "2.0",
+  "folder": "39_frankbase-transparency-ledger",
+  "root": "D:\\Projects\\39_frankbase-transparency-ledger",
+  "purpose": "Public transparency ledger repository for FrankBase.",
+  "parent_map": "../Projects_map.md",
+  "has_git": true,
+  "summary": {
+    "folders": 1,
+    "direct_files": 9,
+    "total_files": 17,
+    "total_bytes": 54066
+  },
+  "tree_personas": {
+    "_from_F_ledger_archive": "Internal/support folder: from F ledger archive.",
+    ".gitignore": "Git ignore rules protecting secrets and build artifacts.",
+    "ecosystem-manifest.json": "JSON config/data file: ecosystem manifest.",
+    "llms.txt": "Text document/notes: llms.",
+    "project_map.json": "JSON config/data file: project map.",
+    "PROJECT_STATUS.md": "Markdown documentation: PROJECT STATUS.",
+    "README.md": "Project overview, setup instructions, and documentation.",
+    "SECURITY_AUDIT.md": "Markdown documentation: SECURITY AUDIT.",
+    "39_frankbase-transparency-ledger_map.json": "SSOT 2-tier persona map JSON.",
+    "39_frankbase-transparency-ledger_map.md": "Auto-generated 2-tier persona map Markdown."
+  },
+  "entries": {
+    ".gitignore": {
+      "type": "file",
+      "files": 1,
+      "size_bytes": 130,
+      "mtime": "2026-12-19"
+    },
+    "_from_F_ledger_archive": {
+      "type": "dir",
+      "files": 8,
+      "size_bytes": 24917,
+      "mtime": "2026-12-20"
+    },
+    "ecosystem-manifest.json": {
+      "type": "file",
+      "files": 1,
+      "size_bytes": 5353,
+      "mtime": "2026-12-19"
+    },
+    "llms.txt": {
+      "type": "file",
+      "files": 1,
+      "size_bytes": 2715,
+      "mtime": "2026-12-19"
+    },
+    "project_map.json": {
+      "type": "file",
+      "files": 1,
+      "size_bytes": 1821,
+      "mtime": "2026-12-19"
+    },
+    "PROJECT_STATUS.md": {
+      "type": "file",
+      "files": 1,
+      "size_bytes": 489,
+      "mtime": "2026-12-19"
+    },
+    "README.md": {
+      "type": "file",
+      "files": 1,
+      "size_bytes": 15370,
+      "mtime": "2026-12-19"
+    },
+    "SECURITY_AUDIT.md": {
+      "type": "file",
+      "files": 1,
+      "size_bytes": 3271,
+      "mtime": "2026-12-19"
+    },
+    "39_frankbase-transparency-ledger_map.json": {
+      "type": "file",
+      "files": 1,
+      "size_bytes": 0,
+      "mtime": "2026-12-25"
+    },
+    "39_frankbase-transparency-ledger_map.md": {
+      "type": "file",
+      "files": 1,
+      "size_bytes": 0,
+      "mtime": "2026-12-25"
+    }
+  },
+  "project_id": "39_frankbase-transparency-ledger",
+  "domain": "https://frankbase.com"
+}
