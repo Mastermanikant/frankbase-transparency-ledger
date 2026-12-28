@@ -1,0 +1,14 @@
+{
+  "id": "PLAN-001",
+  "title": "Topic title",
+  "status": "discussion",
+  "priority": "P1",
+  "updated": "2026-12-28",
+  "latest_decision": "",
+  "history": [
+    {
+      "date": "2026-12-28",
+      "summary": "Initial topic created."
+    }
+  ]
+}

@@ -10,3 +10,14 @@ _releases/
 *.exe
 *.apk
 *.msi
+
+# === MM ECOSYSTEM SECRET SHIELD ===
+secrets/
+.secrets/
+*_SESSION.json
+*[Kk]ey*.bat
+*.p12
+*.pem
+.env
+.env.*
+!.env.example
